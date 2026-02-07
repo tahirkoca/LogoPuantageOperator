@@ -1,0 +1,34 @@
+## Dictionary
+/bin/
+/obj/
+/.vs/
+/*.user
+/*.suo
+/*.userprefs
+/*.usertasks
+/*.userosscache
+/*.sln.docstates
+
+## Other
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+.project
+.classpath
+.settings/
+.springBeans
+*.log
+*.tmp
+*.bak
+*.swp
+*.~*
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Security
+App.config
